@@ -3,3 +3,9 @@ name = "SigmaOS-onlyoffice-forms"
 version = "0.1.0"
 category = "productivity"
 description = "SigmaOS OnlyOffice — Forms component"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-onlyoffice"
+date = "2026-12-04"
+note = "Template scaffold merged into SigmaOS-onlyoffice (sigma_hub family plan); repo archived (reversible via unarchive)."
