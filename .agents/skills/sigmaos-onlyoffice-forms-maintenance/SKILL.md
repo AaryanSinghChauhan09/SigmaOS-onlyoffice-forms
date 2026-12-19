@@ -1,6 +1,6 @@
 ---
 name: sigmaos-onlyoffice-forms-maintenance
-description: Maintain SigmaOS-onlyoffice-forms (system): SigmaOS OnlyOffice — Forms component
+description: "Maintain SigmaOS-onlyoffice-forms (system): SigmaOS OnlyOffice — Forms component"
 ---
 
 # SigmaOS-onlyoffice-forms Maintenance & Parity Skill
