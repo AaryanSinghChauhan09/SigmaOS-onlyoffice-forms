@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS OnlyOffice — Forms component
+- **Description:** OnlyOffice forms library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-onlyoffice-forms` · Version `0.1.0` · Kind `component` · Category `productivity`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
