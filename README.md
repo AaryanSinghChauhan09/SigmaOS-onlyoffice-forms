@@ -1,6 +1,6 @@
 # SigmaOS-onlyoffice-forms
 
-- **Description:** SigmaOS OnlyOffice — Forms component
+- **Description:** OnlyOffice forms library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~386 non-empty LOC
 - **Tests:** none detected
