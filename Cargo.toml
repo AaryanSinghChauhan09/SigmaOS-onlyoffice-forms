@@ -3,7 +3,7 @@ name = "sigmaos_onlyoffice_forms"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS OnlyOffice — Forms component"
+description = "OnlyOffice forms library"
 
 [[bin]]
 name = "onlyoffice-forms"
